@@ -148,4 +148,3 @@ Warm, shallow coral reefs like the one in the book need clear, warm tropical wat
 - [Corals and Coral Reefs (Smithsonian Ocean)](https://ocean.si.edu/ocean-life/invertebrates/corals-and-coral-reefs)
 - [Shallow Coral Reef Habitat (NOAA Fisheries)](https://www.fisheries.noaa.gov/national/habitat-conservation/shallow-coral-reef-habitat)
 - [What is coral bleaching? (NOAA National Ocean Service)](https://oceanservice.noaa.gov/facts/coral_bleach.html)
-- [

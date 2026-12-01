@@ -1,0 +1,179 @@
+{
+ "slug": "the-old-path-song",
+ "lang": "de",
+ "title": "Das Lied vom alten Pfad",
+ "source": "a2-books_book17-the-old-path-song-translations.json",
+ "pages": {
+  "p01": {
+   "en": "To everyone who ever rushed ahead: the old paths still have songs to teach. A story about learning from those who came before.",
+   "text": [
+    "Für alle, die schon einmal vorausgerannt sind: Die alten Wege haben noch Lieder zu lehren.",
+    "Eine Geschichte darüber, von denen zu lernen, die vor uns kamen."
+   ],
+   "placedBy": "english"
+  },
+  "p02": {
+   "en": "",
+   "text": [
+    "Der Wert hinter dieser Geschichte. Das Volk der Akan in Ghana kennt ein Symbol namens Sankofa: ein Vogel, der vorwärtsgeht und dabei zurückschaut. Es stammt aus einem alten Sprichwort: „Es ist nicht falsch, zurückzugehen und zu holen, was man vergessen hat.“ Die Weisheit derer vor uns hilft uns, unseren Weg nach vorn zu finden."
+   ],
+   "placedBy": "key"
+  },
+  "p03": {
+   "en": "In a green forest lived Ama, a young pangolin with shiny scales like a pinecone and one golden scale on the tip of her tail.",
+   "text": [
+    "In einem grünen Wald lebte Ama, ein junges Schuppentier mit glänzenden Schuppen wie ein Tannenzapfen und einer goldenen Schuppe an der Schwanzspitze."
+   ],
+   "placedBy": "english"
+  },
+  "p04": {
+   "en": "Ama loved new things best of all: new paths, new games, new ways through the trees. \"Look!\" she'd shout. \"I found a new way!\"",
+   "text": [
+    "Ama liebte Neues am allermeisten: neue Wege, neue Spiele, neue Pfade durch die Bäume. „Seht mal!“, rief sie. „Ich habe einen neuen Weg gefunden!“"
+   ],
+   "placedBy": "english"
+  },
+  "p05": {
+   "en": "Every evening, Nana tapped her tail on a hollow log by the old silk-cotton tree. Katum, ka-tum. And she sang her old song:",
+   "text": [
+    "Jeden Abend klopfte Nana mit dem Schwanz auf einen hohlen Baumstamm neben dem alten Kapokbaum. Ka-tum, ka-tum. Und sie sang ihr altes Lied:"
+   ],
+   "placedBy": "english"
+  },
+  "p06": {
+   "en": "\"Three round stones, then the bent old palm, down the dry stream to the fig tree's arms.\" Ama yawned. \"Old songs are boring, Nana!\"",
+   "text": [
+    "„Drei runde Steine, dann die alte, krumme Palme, den trockenen Bach entlang zu den Armen des Feigenbaums.“ Ama gähnte. „Alte Lieder sind langweilig, Nana!“"
+   ],
+   "placedBy": "english"
+  },
+  "p07": {
+   "en": "And off she ran with her best friend Kwesi, a bushbaby with big round eyes. Together they made new paths all over the forest.",
+   "text": [
+    "Und fort rannte sie mit ihrem besten Freund Kwesi, einem Buschbaby mit großen runden Augen. Gemeinsam fanden sie überall im Wald neue Wege."
+   ],
+   "placedBy": "english"
+  },
+  "p08": {
+   "en": "\"This is the swinging way!\" said Kwesi. \"This is the tunnel way!\" said Ama. Every day they found something new, and it was wonderful.",
+   "text": [
+    "„Das ist der Schaukelweg!“, sagte Kwesi. „Und das ist der Tunnelweg!“, sagte Ama. Jeden Tag fanden sie etwas Neues, und es war wunderbar."
+   ],
+   "placedBy": "english"
+  },
+  "p09": {
+   "en": "Then the dry, dusty wind came. The leaves fell. The fruit was gone. All through the forest, tummies rumbled and the animals grew quiet.",
+   "text": [
+    "Dann kam der trockene, staubige Wind. Die Blätter fielen. Das Obst war weg. Im ganzen Wald knurrten die Bäuche, und die Tiere wurden still."
+   ],
+   "placedBy": "english"
+  },
+  "p10": {
+   "en": "Ama tried every new path she knew. Nothing. \"Didn't the old ones know a place?\" asked Kwesi. Ama frowned. \"Three round stones... and... I forget.\"",
+   "text": [
+    "Ama probierte jeden neuen Weg aus, den sie kannte. Nichts. „Wussten die Alten nicht einen Ort?“, fragte Kwesi. Ama runzelte die Stirn. „Drei runde Steine ... und ... ich hab's vergessen.“"
+   ],
+   "placedBy": "english"
+  },
+  "p11": {
+   "en": "Ama's cheeks felt hot. Nana had sung that song every single evening, and she had never really listened. She could keep looking for new paths...",
+   "text": [
+    "Amas Wangen wurden heiß. Nana hatte dieses Lied jeden einzelnen Abend gesungen, und Ama hatte nie richtig zugehört. Sie konnte weiter nach neuen Wegen suchen ..."
+   ],
+   "placedBy": "english"
+  },
+  "p12": {
+   "en": "\"No,\" said Ama. \"I'm going back to fetch it.\" She ran all the way home to the old silkcotton tree. Ka-tum, ka-tum went her heart.",
+   "text": [
+    "„Nein“, sagte Ama. „Ich gehe zurück und hole es mir.“ Sie rannte den ganzen Weg bis zum alten Kapokbaum. Ka-tum, ka-tum, machte ihr Herz."
+   ],
+   "placedBy": "english"
+  },
+  "p13": {
+   "en": "\"Nana,\" Ama panted, \"please sing me the old path song again. This time, I'll really listen.\" Nana smiled and tapped her tail. Ka-tum, ka-tum.",
+   "text": [
+    "„Nana“, keuchte Ama, „bitte sing mir das Lied vom alten Pfad noch einmal. Diesmal höre ich wirklich zu.“ Nana lächelte und klopfte mit dem Schwanz. Ka-tum, ka-tum."
+   ],
+   "placedBy": "english"
+  },
+  "p14": {
+   "en": "Ama closed her eyes and listened to every word. \"My Nana sang it to me,\" said Nana softly, \"and her Nana sang it to her.\"",
+   "text": [
+    "Ama schloss die Augen und lauschte jedem Wort. „Meine Nana hat es mir vorgesungen“, sagte Nana leise, „und ihre Nana hat es ihr vorgesungen.“"
+   ],
+   "placedBy": "english"
+  },
+  "p15": {
+   "en": "Ama hurried back to the hungry animals. \"Follow me!\" Three round stones: there they were! Then the bent old palm, just like the song said.",
+   "text": [
+    "Ama eilte zurück zu den hungrigen Tieren. „Folgt mir!“ Drei runde Steine: Da waren sie! Dann die alte, krumme Palme, genau wie im Lied."
+   ],
+   "placedBy": "english"
+  },
+  "p16": {
+   "en": "Down the dry stream they went. But the dust grew so thick that the animals behind her couldn't see where she was going.",
+   "text": [
+    "Sie gingen den trockenen Bach entlang. Doch der Staub wurde so dick, dass die Tiere hinter ihr nicht sehen konnten, wohin sie ging."
+   ],
+   "placedBy": "english"
+  },
+  "p17": {
+   "en": "Then Ama had a new idea. She tapped her tail against her hard scales. Ka-tum, katum! \"Follow the beat!\" she called.",
+   "text": [
+    "Da hatte Ama eine neue Idee. Sie klopfte mit dem Schwanz auf ihre harten Schuppen. Ka-tum, ka-tum! „Folgt dem Rhythmus!“, rief sie."
+   ],
+   "placedBy": "english"
+  },
+  "p18": {
+   "en": "Through the dusty air, everyone followed the sound: the hornbill, the little antelopes, the monkeys, and Kwesi hopping close behind. Ka-tum, ka-tum!",
+   "text": [
+    "Durch die staubige Luft folgten alle dem Klang: der Nashornvogel, die kleinen Antilopen, die Affen und Kwesi, der dicht hinterherhüpfte. Ka-tum, ka-tum!"
+   ],
+   "placedBy": "english"
+  },
+  "p19": {
+   "en": "At the end of the dry stream, Ama couldn't see the fig tree anywhere. So she climbed a tall tree, up, up, into the treetops.",
+   "text": [
+    "Am Ende des trockenen Bachs konnte Ama den Feigenbaum nirgends sehen. Da kletterte sie auf einen hohen Baum, hinauf, hinauf, bis in die Wipfel."
+   ],
+   "placedBy": "english"
+  },
+  "p20": {
+   "en": "Above the dust, she looked all around. There it was: a giant fig tree with wide, wide arms. \"This way!\" she called. Ka-tum, ka-tum!",
+   "text": [
+    "Über dem Staub sah sie sich überall um. Da war er: ein riesiger Feigenbaum mit weiten, weiten Armen. „Hier entlang!“, rief sie. Ka-tum, ka-tum!"
+   ],
+   "placedBy": "english"
+  },
+  "p21": {
+   "en": "Under the wide evening sky stood the old fig tree, heavy with sweet figs. There was plenty for everyone, and busy ants for Ama too.",
+   "text": [
+    "Unter dem weiten Abendhimmel stand der alte Feigenbaum, schwer von süßen Feigen. Es gab genug für alle, und fleißige Ameisen für Ama auch."
+   ],
+   "placedBy": "english"
+  },
+  "p22": {
+   "en": "Everyone ate and ate until their tummies were round. \"The old song was right!\" said Kwesi. \"Yes,\" said Ama, \"and it's still right now.\"",
+   "text": [
+    "Alle aßen und aßen, bis ihre Bäuche rund waren. „Das alte Lied hatte recht!“, sagte Kwesi. „Ja“, sagte Ama, „und es hat auch heute noch recht.“"
+   ],
+   "placedBy": "english"
+  },
+  "p23": {
+   "en": "Back home, Ama turned the old song into a brand-new clapping game, and all the little ones learned it. Nana tapped along. Ka-tum, ka-tum.",
+   "text": [
+    "Zu Hause machte Ama aus dem alten Lied ein ganz neues Klatschspiel, und alle Kleinen lernten es. Nana klopfte mit. Ka-tum, ka-tum."
+   ],
+   "placedBy": "english"
+  },
+  "p24": {
+   "en": "Old songs and new games went together now. It's never too late to go back for what you left behind. The End",
+   "text": [
+    "Alte Lieder und neue Spiele gehörten jetzt zusammen. Es ist nie zu spät, zurückzugehen und zu holen, was man zurückgelassen hat.",
+    "Ende"
+   ],
+   "placedBy": "english"
+  }
+ },
+ "unplaced": []
+}

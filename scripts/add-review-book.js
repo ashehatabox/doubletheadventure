@@ -1,8 +1,9 @@
 #!/usr/bin/env node
-// Puts a book's French text into the reviewer area (/review).
+// Puts a book's translated text (French by default) into the reviewer area (/review).
 //   node scripts/add-review-book.js <slug> <translations.json> [--lang fr]
 // Reads the translations file from the Kids books project (any of its shapes), matches each line to a reader
-// page (content/reader/<slug>/manifest.json) by its English text, and writes content/review/<slug>.json:
+// page (content/reader/<slug>/manifest.json) by its English text, and writes content/review/<slug>.json
+// (French) or content/review/<lang>/<slug>.json (other languages):
 //   { slug, lang, pages: { p03: { en: "...", text: ["French line", ...] }, ... }, unplaced: [...] }
 // A line with no English is placed by reading order (lengths), and the output says so: check it on /review.
 const fs = require('fs');
@@ -52,7 +53,7 @@ function pairs() {
 }
 
 const all = pairs().filter((p) => p.fr && p.fr.trim());
-const story = all.filter((p) => !SKIP.test(p.key.split('.').pop()) && !SKIP.test(p.key.split('.')[0]) && !/^(Publishing|Double the Adventure\.*|Pr\u00e9face\s*:.*)$/i.test(p.fr.trim()));
+const story = all.filter((p) => !SKIP.test(p.key.split('.').pop()) && !SKIP.test(p.key.split('.')[0]) && !/^(Publishing|Double the Adventure\.*|(Pr\u00e9face|Vorwort|Prefacio|Prefazione)\s*:.*)$/i.test(p.fr.trim()));
 
 // ---------- Matching ----------
 const norm = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -132,8 +133,10 @@ const ordered = {};
 order.forEach((pg) => { if (out.pages[pg]) ordered[pg] = out.pages[pg]; });
 out.pages = ordered;
 
-fs.mkdirSync(path.join(ROOT, 'content', 'review'), { recursive: true });
-const dest = path.join(ROOT, 'content', 'review', `${slug}.json`);
+// French books sit in content/review/ (the first language); every other language in content/review/<lang>/.
+const destDir = LANG === 'fr' ? path.join(ROOT, 'content', 'review') : path.join(ROOT, 'content', 'review', LANG);
+fs.mkdirSync(destDir, { recursive: true });
+const dest = path.join(destDir, `${slug}.json`);
 fs.writeFileSync(dest, JSON.stringify(out, null, 1) + '\n');
 const byOrder = Object.values(ordered).filter((p) => p.placedBy === 'order').length;
 const empty = textPages.filter((pg) => !ordered[pg]);

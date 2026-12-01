@@ -109,7 +109,29 @@ const form = (port, p, data, headers) => req(port, p, { method: 'POST', body: ne
     r = await req(port, `/review/${SLUG}?p=${page.id}`, { headers: c });
     assert.ok(r.body.includes('Merci !'), 'she sees the reply');
 
-    console.log(`review: ok (${review.slugs().length} books, tested ${SLUG} ${page.id})`);
+    // 5. A German reviewer: German words, German books, no French refrain questions, comments tagged "de".
+    if (review.slugs('de').length) {
+      r = await form(port, '/admin/review/invite', { name: 'Greta', days: '30', lang: 'de' }, origin);
+      const deLink = new URL(new URLSearchParams(r.headers.location.split('?')[1].split('#')[0]).get('link'));
+      r = await req(port, deLink.pathname);
+      const dc = { Cookie: String(r.headers['set-cookie']).split(';')[0] };
+      r = await req(port, '/review', { headers: dc });
+      assert.ok(r.body.includes('Hallo Greta') && r.body.includes('Die Bücher'), 'German home');
+      assert.ok(!r.body.includes('/review/answer'), 'no French refrain questions for German');
+      const dslug = review.slugs('de')[0];
+      const dbook = review.book(dslug, 'de');
+      const dpage = dbook.pages.find((p) => p.sentences.length);
+      r = await req(port, `/review/${dslug}?p=${dpage.id}`, { headers: dc });
+      assert.ok(r.body.includes('Diesen Satz kommentieren') && r.body.includes('lang="de"'), 'German page');
+      await form(port, `/review/${dslug}/comment`, { page: dpage.id, s: '0', kind: 'correction', proposed: 'Ein besserer Satz.' }, dc);
+      const g = await review.comments({ reviewer: 'Greta' });
+      assert.strictEqual(g[0].lang, 'de');
+      assert.strictEqual(g[0].original, dpage.sentences[0], 'German original text');
+      r = await req(port, '/review/start/' + review.makeToken({ name: 'Old', lang: 'de', days: -1 }));
+      assert.ok(r.body.includes('Dieser Link ist abgelaufen'), 'expired German link speaks German');
+    }
+
+    console.log(`review: ok (${review.slugs().length} French books, ${review.slugs('de').length} German, tested ${SLUG} ${page.id})`);
   } finally {
     server.close();
     fs.rmSync(process.env.DATA_DIR, { recursive: true, force: true });

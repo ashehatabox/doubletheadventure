@@ -2,11 +2,11 @@
 <main class="rv-wrap rv-gone">
   <p class="rv-brand">A² Publishing</p>
   <% if (typeof error !== 'undefined' && error) { %>
-  <h1>Un petit problème.</h1>
-  <p>Votre commentaire n'a peut-être pas été enregistré. Revenez en arrière et réessayez dans un instant.</p>
+  <h1><%= t.problemH %></h1>
+  <p><%= t.problemP %></p>
   <% } else { %>
-  <h1>Ce lien a expiré.</h1>
-  <p>Demandez un nouveau lien à Abdallah. Il vous l'enverra par courriel.</p>
+  <h1><%= t.expiredH %></h1>
+  <p><%= t.expiredP %></p>
   <% } %>
 </main>
 </body>

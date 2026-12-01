@@ -65,9 +65,9 @@ body.rv { margin: 0; background: var(--rv-cream); color: var(--rv-ink); font-fam
 .rv-btn-ok:hover { background: var(--rv-ok-tint); }
 .rv-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
 .rv-field { display: flex; flex-direction: column; gap: 6px; font-weight: 700; font-size: 16px; }
-.rv-field input, .rv-field textarea { font: inherit; font-weight: 400; color: var(--rv-ink); background: var(--rv-white); border: 1px solid var(--rv-line-strong); border-radius: 12px; padding: 11px 12px; min-height: 46px; width: 100%; }
+.rv-field input, .rv-field textarea, .rv-field select { font: inherit; font-weight: 400; color: var(--rv-ink); background: var(--rv-white); border: 1px solid var(--rv-line-strong); border-radius: 12px; padding: 11px 12px; min-height: 46px; width: 100%; }
 .rv-field textarea { resize: vertical; line-height: 1.5; }
-.rv-field textarea[lang="fr"], .rv-field input[lang="fr"] { font-family: var(--rv-story); font-size: 18px; }
+.rv-field textarea[lang="fr"], .rv-field input[lang="fr"], .rv-field textarea[lang="de"], .rv-field input[lang="de"] { font-family: var(--rv-story); font-size: 18px; }
 .rv-card { background: var(--rv-paper); border: 1px solid var(--rv-line); border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
 .rv-ok { color: var(--rv-ok); font-weight: 700; }
 .rv-done { background: var(--rv-ok-tint); color: var(--rv-ok); font-weight: 700; padding: 12px 16px; border-radius: 12px; }

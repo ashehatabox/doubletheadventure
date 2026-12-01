@@ -1,0 +1,226 @@
+{
+ "slug": "friendship-bridge",
+ "lang": "de",
+ "title": "Die Freundschaftsbrücke",
+ "source": "a2-books_book03-friendship-bridge-translations.json",
+ "pages": {
+  "p01": {
+   "en": "To those who build stuff like Venny & Sammy A story about Teamwork.",
+   "text": [
+    "Für alle, die etwas bauen – wie Venny und Sammy"
+   ],
+   "placedBy": "english"
+  },
+  "p03": {
+   "en": "In a peaceful forest, by the edge of a wide, rushing river, lived a beaver named Venny and a squirrel named Sammy.",
+   "text": [
+    "In einem friedlichen Wald, am Ufer eines breiten, reißenden Flusses, lebten ein Biber namens Venny und ein Eichhörnchen namens Sammy."
+   ],
+   "placedBy": "english"
+  },
+  "p04": {
+   "en": "One day, Venny and Sammy spotted the biggest, juiciest strawberry bush on the other side of the river",
+   "text": [
+    "Eines Tages entdeckten Venny und Sammy am anderen Ufer den größten, saftigsten Erdbeerbusch."
+   ],
+   "placedBy": "english"
+  },
+  "p05": {
+   "en": "“Let’s build a bridge!” Venny said excitedly. “Yes!” Sammy agreed.",
+   "text": [
+    "„Lass uns eine Brücke bauen!“, rief Venny aufgeregt. „Ja!“, stimmte Sammy zu."
+   ],
+   "placedBy": "english"
+  },
+  "p06": {
+   "en": "“We should build it with strong logs,” Venny said, tapping his thick tail. “It needs to be sturdy.”",
+   "text": [
+    "„Wir sollten sie aus starken Baumstämmen bauen“, sagte Venny und klopfte mit seinem dicken Schwanz. „Sie muss stabil sein.“"
+   ],
+   "placedBy": "english"
+  },
+  "p07": {
+   "en": "“No, no!” Sammy squeaked. “We should use light branches so it’s quick and easy!",
+   "text": [
+    "„Nein, nein!“, quiekte Sammy. „Wir nehmen leichte Zweige, dann geht es schnell und einfach!“"
+   ],
+   "placedBy": "english"
+  },
+  "p08": {
+   "en": "As usual they both had different ideas. They argued and argued until finally,",
+   "text": [
+    "Wie immer hatten die beiden verschiedene Ideen. Sie stritten und stritten, bis sie"
+   ],
+   "placedBy": "english"
+  },
+  "p09": {
+   "en": "they decided to build separate bridges their own way.",
+   "text": [
+    "schließlich beschlossen, jeder auf seine Art eine eigene Brücke zu bauen."
+   ],
+   "placedBy": "english"
+  },
+  "p10": {
+   "en": "Venny gathered heavy logs and built his bridge.",
+   "text": [
+    "Venny sammelte schwere Baumstämme und baute seine Brücke."
+   ],
+   "placedBy": "english"
+  },
+  "p11": {
+   "en": "But the logs were too big and float away into the river with a big splash!",
+   "text": [
+    "Aber die Stämme waren zu groß und trieben mit einem lauten Platsch den Fluss hinunter!"
+   ],
+   "placedBy": "english"
+  },
+  "p12": {
+   "en": "Sammy used light branches to build his bridge.",
+   "text": [
+    "Sammy baute seine Brücke aus leichten Zweigen."
+   ],
+   "placedBy": "english"
+  },
+  "p13": {
+   "en": "But the branches were too flimsy, and his bridge wobbled and collapsed with a loud crack!",
+   "text": [
+    "Aber die Zweige waren zu dünn, und seine Brücke wackelte und brach mit einem lauten Knacks zusammen!"
+   ],
+   "placedBy": "english"
+  },
+  "p14": {
+   "en": "They both sat by the river, wet and frustrated.",
+   "text": [
+    "Beide saßen nass und frustriert am Fluss."
+   ],
+   "placedBy": "english"
+  },
+  "p15": {
+   "en": "“Your idea didn’t work!” Sammy huffed. “Well, neither did yours!” Venny grumbled.",
+   "text": [
+    "„Deine Idee hat nicht funktioniert!“, schnaubte Sammy. „Deine aber auch nicht!“, grummelte Venny."
+   ],
+   "placedBy": "english"
+  },
+  "p16": {
+   "en": "After a moment, Sammy sighed. “Maybe… we should try working together?”",
+   "text": [
+    "Nach einer Weile seufzte Sammy. „Vielleicht … sollten wir es zusammen versuchen?“"
+   ],
+   "placedBy": "english"
+  },
+  "p17": {
+   "en": "Venny thought for a second and nodded. “Yeah, maybe combining our ideas is the best way.”",
+   "text": [
+    "Venny überlegte kurz und nickte. „Ja, vielleicht ist es am besten, unsere Ideen zu verbinden.“"
+   ],
+   "placedBy": "english"
+  },
+  "p18": {
+   "en": "“Your logs are really strong,” Sammy admitted. “But they’re too heavy on their own.”",
+   "text": [
+    "„Deine Stämme sind richtig stark“, gab Sammy zu. „Aber allein sind sie zu schwer.“"
+   ],
+   "placedBy": "english"
+  },
+  "p19": {
+   "en": "Venny scratched his head. “And your branches are light and flexible, but too weak to hold everything up.”",
+   "text": [
+    "Venny kratzte sich am Kopf. „Und deine Zweige sind leicht und biegsam, aber zu schwach, um alles zu halten.“"
+   ],
+   "placedBy": "english"
+  },
+  "p20": {
+   "en": "Sammy’s eyes lit up. “What if we use my soft branches to tie your big logs together?”",
+   "text": [
+    "Sammys Augen leuchteten auf. „Was, wenn wir meine weichen Zweige benutzen, um deine dicken Stämme zusammenzubinden?“"
+   ],
+   "placedBy": "english"
+  },
+  "p21": {
+   "en": "Venny grinned. “That might actually work! The logs will be sturdy, and the branches will keep them from floating away.”",
+   "text": [
+    "Venny grinste. „Das könnte wirklich klappen! Die Stämme sind stabil, und die Zweige halten sie fest, damit sie nicht wegtreiben.“"
+   ],
+   "placedBy": "english"
+  },
+  "p22": {
+   "en": "So, they got to work. Venny brought strong logs",
+   "text": [
+    "Also machten sie sich an die Arbeit. Venny brachte starke Stämme"
+   ],
+   "placedBy": "english"
+  },
+  "p23": {
+   "en": "and Sammy tied them together with flexible branches.",
+   "text": [
+    "und Sammy band sie mit biegsamen Zweigen zusammen."
+   ],
+   "placedBy": "english"
+  },
+  "p24": {
+   "en": "They laughed and cheered as they worked,",
+   "text": [
+    "Sie lachten und jubelten bei der Arbeit"
+   ],
+   "placedBy": "english"
+  },
+  "p25": {
+   "en": "realizing how much faster and better it was when they helped each other.",
+   "text": [
+    "und merkten, wie viel schneller und besser es ging, wenn sie sich halfen."
+   ],
+   "placedBy": "english"
+  },
+  "p26": {
+   "en": "By the end of the day, they had built the sturdiest, most beautiful bridge the forest had ever seen",
+   "text": [
+    "Am Ende des Tages hatten sie die stabilste und schönste Brücke gebaut, die der Wald je gesehen hatte."
+   ],
+   "placedBy": "english"
+  },
+  "p27": {
+   "en": "Together, Venny and Sammy crossed the bridge, excited to reach the strawberry bush.",
+   "text": [
+    "Gemeinsam gingen Venny und Sammy über die Brücke, voller Vorfreude auf den Erdbeerbusch."
+   ],
+   "placedBy": "english"
+  },
+  "p28": {
+   "en": "As they munched on the juicy strawberries, Sammy smiled. “We did it!”",
+   "text": [
+    "Während sie die saftigen Erdbeeren naschten, lächelte Sammy. „Wir haben es geschafft!“"
+   ],
+   "placedBy": "english"
+  },
+  "p29": {
+   "en": "Venny grinned. “Yep! Together, we can do more.”",
+   "text": [
+    "Venny grinste. „Jawohl! Zusammen schaffen wir mehr.“"
+   ],
+   "placedBy": "english"
+  },
+  "p30": {
+   "en": "From that day on, Venny and Sammy became the best of friends",
+   "text": [
+    "Von diesem Tag an waren Venny und Sammy die allerbesten Freunde"
+   ],
+   "placedBy": "english"
+  },
+  "p31": {
+   "en": "knowing that teamwork made everything better —and a lot more fun!",
+   "text": [
+    "und wussten: Teamarbeit macht alles besser – und viel lustiger!"
+   ],
+   "placedBy": "english"
+  },
+  "p32": {
+   "en": "The End",
+   "text": [
+    "Ende"
+   ],
+   "placedBy": "english"
+  }
+ },
+ "unplaced": []
+}

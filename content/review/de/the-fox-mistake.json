@@ -1,0 +1,226 @@
+{
+ "slug": "the-fox-mistake",
+ "lang": "de",
+ "title": "Der Irrtum der Füchse",
+ "source": "a2-books_book04-the-fox-mistake-translations.json",
+ "pages": {
+  "p01": {
+   "en": "To best friends like Felix and Finn. A story about friendship and forgiveness.",
+   "text": [
+    "Für beste Freunde wie Felix und Finn."
+   ],
+   "placedBy": "english"
+  },
+  "p03": {
+   "en": "In a quiet forest, under the golden autumn leaves, lived two foxes named Felix and Finn.",
+   "text": [
+    "In einem stillen Wald, unter dem goldenen Herbstlaub, lebten zwei Füchse namens Felix und Finn."
+   ],
+   "placedBy": "english"
+  },
+  "p04": {
+   "en": "They were the best of friends and did everything together.",
+   "text": [
+    "Sie waren beste Freunde und machten alles zusammen."
+   ],
+   "placedBy": "english"
+  },
+  "p05": {
+   "en": "They raced through the woods, shared tasty fruits, and even built cozy dens side by side.",
+   "text": [
+    "Sie rannten um die Wette durch den Wald, teilten leckere Früchte und bauten sogar gemütliche Höhlen Seite an Seite."
+   ],
+   "placedBy": "english"
+  },
+  "p06": {
+   "en": "One day, Felix found a shiny, round pebble by the river",
+   "text": [
+    "Eines Tages fand Felix einen glänzenden, runden Kieselstein am Fluss."
+   ],
+   "placedBy": "english"
+  },
+  "p07": {
+   "en": "“Look, Finn!” he called. “Isn’t it beautiful?”",
+   "text": [
+    "„Schau mal, Finn!“, rief er. „Ist er nicht wunderschön?“"
+   ],
+   "placedBy": "english"
+  },
+  "p08": {
+   "en": "Felix placed the pebble in his den, proud of his special find.",
+   "text": [
+    "Felix legte den Kieselstein in seine Höhle, stolz auf seinen besonderen Fund."
+   ],
+   "placedBy": "english"
+  },
+  "p09": {
+   "en": "But the next day, it was gone!",
+   "text": [
+    "Aber am nächsten Tag war er weg!"
+   ],
+   "placedBy": "english"
+  },
+  "p10": {
+   "en": "Felix rushed to Finn’s den and saw a shiny pebble sitting by the entrance.",
+   "text": [
+    "Felix rannte zu Finns Höhle und sah einen glänzenden Kieselstein am Eingang liegen."
+   ],
+   "placedBy": "english"
+  },
+  "p11": {
+   "en": "“Finn, you took my pebble!” Felix shouted.",
+   "text": [
+    "„Finn, du hast meinen Kieselstein genommen!“, rief Felix."
+   ],
+   "placedBy": "english"
+  },
+  "p12": {
+   "en": "Finn’s eyes widened. “I didn’t!",
+   "text": [
+    "Finns Augen weiteten sich. „Das war ich nicht!"
+   ],
+   "placedBy": "english"
+  },
+  "p13": {
+   "en": "This is my pebble. I found it near the oak tree!”",
+   "text": [
+    "Das ist mein Kieselstein. Ich habe ihn neben der Eiche gefunden!“"
+   ],
+   "placedBy": "english"
+  },
+  "p14": {
+   "en": "But Felix didn’t believe him. “You’re lying!” he growled.",
+   "text": [
+    "Aber Felix glaubte ihm nicht. „Du lügst!“, knurrte er."
+   ],
+   "placedBy": "english"
+  },
+  "p15": {
+   "en": "Angry and hurt, the two foxes turned their backs on each other and stormed off",
+   "text": [
+    "Wütend und verletzt drehten sich die beiden Füchse den Rücken zu und stürmten davon."
+   ],
+   "placedBy": "english"
+  },
+  "p16": {
+   "en": "Days passed, but neither fox felt happy.",
+   "text": [
+    "Die Tage vergingen, aber keiner der beiden Füchse war glücklich."
+   ],
+   "placedBy": "english"
+  },
+  "p17": {
+   "en": "The forest felt emptier without their laughter and adventures.",
+   "text": [
+    "Der Wald fühlte sich ohne ihr Lachen und ihre Abenteuer leerer an."
+   ],
+   "placedBy": "english"
+  },
+  "p18": {
+   "en": "One evening, Felix was walking by the river",
+   "text": [
+    "Eines Abends spazierte Felix am Fluss entlang,"
+   ],
+   "placedBy": "english"
+  },
+  "p19": {
+   "en": "he saw something sparkling in the water. It was his pebble!",
+   "text": [
+    "als er etwas im Wasser glitzern sah. Es war sein Kieselstein!"
+   ],
+   "placedBy": "english"
+  },
+  "p20": {
+   "en": "Felix realized he had been wrong.",
+   "text": [
+    "Felix erkannte, dass er sich geirrt hatte."
+   ],
+   "placedBy": "english"
+  },
+  "p21": {
+   "en": "The pebble must have rolled out of his den and into the river.",
+   "text": [
+    "Der Kieselstein musste aus seiner Höhle in den Fluss gerollt sein."
+   ],
+   "placedBy": "english"
+  },
+  "p22": {
+   "en": "Feeling ashamed, Felix knew he had to make things right",
+   "text": [
+    "Beschämt wusste Felix, dass er es wiedergutmachen musste."
+   ],
+   "placedBy": "english"
+  },
+  "p23": {
+   "en": "He ran to Finn’s den.",
+   "text": [
+    "Er rannte zu Finns Höhle."
+   ],
+   "placedBy": "english"
+  },
+  "p24": {
+   "en": "“Finn,” Felix said softly, “I found my pebble by the river.",
+   "text": [
+    "„Finn“, sagte Felix leise, „ich habe meinen Kieselstein am Fluss gefunden."
+   ],
+   "placedBy": "english"
+  },
+  "p25": {
+   "en": "I’m so sorry for not believing you.”",
+   "text": [
+    "Es tut mir so leid, dass ich dir nicht geglaubt habe.“"
+   ],
+   "placedBy": "english"
+  },
+  "p26": {
+   "en": "Finn looked at Felix, his eyes softening.",
+   "text": [
+    "Finn sah Felix an, und sein Blick wurde weich."
+   ],
+   "placedBy": "english"
+  },
+  "p27": {
+   "en": "“I was really hurt, Felix. But I forgive you.”",
+   "text": [
+    "„Es hat mir wirklich wehgetan, Felix. Aber ich verzeihe dir.“"
+   ],
+   "placedBy": "english"
+  },
+  "p28": {
+   "en": "The two foxes hugged tightly. “Friends?” Felix asked.",
+   "text": [
+    "Die beiden Füchse umarmten sich fest. „Freunde?“, fragte Felix."
+   ],
+   "placedBy": "english"
+  },
+  "p29": {
+   "en": "“Always,” Finn smiled.",
+   "text": [
+    "„Immer“, lächelte Finn."
+   ],
+   "placedBy": "english"
+  },
+  "p30": {
+   "en": "From that day on, Felix and Finn knew that mistakes could happen,",
+   "text": [
+    "Von diesem Tag an wussten Felix und Finn, dass Fehler passieren können,"
+   ],
+   "placedBy": "english"
+  },
+  "p31": {
+   "en": "but forgiveness made their friendship even stronger.",
+   "text": [
+    "aber dass Vergebung ihre Freundschaft noch stärker machte."
+   ],
+   "placedBy": "english"
+  },
+  "p32": {
+   "en": "The End",
+   "text": [
+    "Ende"
+   ],
+   "placedBy": "english"
+  }
+ },
+ "unplaced": []
+}

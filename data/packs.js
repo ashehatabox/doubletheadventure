@@ -10,7 +10,7 @@ const DAYS = 30; // download links work for this many days after payment
 const kinds = {
   home: {
     priceCents: 399,
-    pages: 12,
+    pageCount: 12,
     title: { en: 'Home activity pack', fr: 'Trousse d’activités maison' },
     text: {
       en: '12 printable pages: stick puppets, feelings, story order, tracing, a craft, real-animal facts, coloring, talk cards and a certificate. Instant PDF download.',
@@ -36,7 +36,7 @@ const kinds = {
   },
   classroom: {
     priceCents: 699,
-    pages: 28,
+    pageCount: 28,
     title: { en: 'Classroom SEL pack', fr: 'Trousse SEL pour la classe' },
     text: {
       en: 'A five-day plan with word cards, a poster, a feelings chart, sequencing cards, an observation grid, exit tickets and family letters in five languages, plus the home pack. Instant PDF download.',

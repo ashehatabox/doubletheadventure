@@ -418,7 +418,7 @@ function packCards(h, req, onlySlug) {
       const p = shop.find(`pack-${kind}-${b.slug}`);
       if (!p) return null;
       const k = packs.kinds[kind];
-      return { id: p.id, kind, book: bookView(b, h, req), title: h.pick(k.title), text: h.pick(k.text), licence: h.pick(k.licence), pages: k.pages, price: (p.priceCents / 100).toFixed(2), preview: packs.preview(b.slug, kind), href: h.url(`/shop/packs/${b.slug}/${kind}`) };
+      return { id: p.id, kind, book: bookView(b, h, req), title: h.pick(k.title), text: h.pick(k.text), licence: h.pick(k.licence), pages: k.pageCount, price: (p.priceCents / 100).toFixed(2), preview: packs.preview(b.slug, kind), href: h.url(`/shop/packs/${b.slug}/${kind}`) };
     }).filter(Boolean));
 }
 router.get('/shop', (req, res) => {

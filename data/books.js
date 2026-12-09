@@ -48,7 +48,8 @@ const books = [
     n: 10, slug: 'the-spring-that-wanted-to-stay',
     title: { en: 'The Spring That Wanted to Stay', fr: 'La source qui voulait rester' },
     subtitle: { en: 'A Story About Generosity and the Gifts We Pass On' },
-    value: 'generosity', moments: ['sharing', 'nature'], status: 'soon', languages: FIVE, color: '#9FD3F0',
+    value: 'generosity', moments: ['sharing', 'nature'], status: 'live', languages: FIVE, color: '#9FD3F0',
+    amazon: az('B0HSVVQF9J'), kindle: az('B0HNJD56HX'), // Live on KDP (checked Dec 8, 2026)
     hero: { en: 'Nura, a tiny mountain spring, and Willo the willow' },
     blurb: { en: 'Nura is afraid she will spread thin and disappear, so when a storm blocks her stream she keeps all of herself. But the longer she holds on, the quieter she becomes, and the valley below begins to dry.' },
     themeLine: { en: 'Water that is held grows still. Water that is shared stays alive.' }
@@ -57,7 +58,8 @@ const books = [
     n: 11, slug: 'the-light-that-grows',
     title: { en: 'The Light That Grows', fr: 'La lumière qui grandit' },
     subtitle: { en: 'A Story About Kindness and the Gifts That Grow When We Share Them' },
-    value: 'kindness', moments: ['kindness', 'sharing', 'brave'], status: 'soon', languages: FIVE, color: '#FFE08A',
+    value: 'kindness', moments: ['kindness', 'sharing', 'brave'], status: 'live', languages: FIVE, color: '#FFE08A',
+    amazon: az('B0HSV3YSF7'), kindle: az('B0HP7R7FZR'), // Live on KDP (checked Dec 8, 2026)
     hero: { en: 'Lumi, the smallest firefly in the meadow' },
     blurb: { en: 'Lumi hides her glow under a leaf to save it. Then comes the Night of No Moon, and her best friend Moss is lost in the brambles. To help him, Lumi must go out and shine.' },
     themeLine: { en: 'Some gifts grow bigger every time you give them away.' }
@@ -68,8 +70,11 @@ const books = [
     subtitle: { en: 'A Story About Sharing Our Feelings and the Friends Who Listen', fr: 'Une histoire sur le partage de nos émotions et les amis qui écoutent' },
     value: 'feelings', moments: ['big-feelings', 'friendship'], status: 'live', languages: FIVE, color: '#FFB3B3',
     // Live Nov 2026: paperback B0HQXRK4Y1, Kindle B0HQXZJXKY.
-    amazon: az('B0HQXRK4Y1', { es: 'B0HQXP8JSQ' }), kindle: az('B0HQXZJXKY'), // ES store: Las piedras de Tavi paperback
-    editions: [{ lang: 'es', title: 'Las piedras de Tavi', paperback: 'B0HQXP8JSQ' }],
+    amazon: az('B0HQXRK4Y1', { es: 'B0HQXP8JSQ', fr: 'B0HRRDDQNB' }), kindle: az('B0HQXZJXKY'), // ES store: Las piedras de Tavi; FR store: Les cailloux de Tavi (paperbacks)
+    editions: [
+      { lang: 'fr', title: 'Les cailloux de Tavi', paperback: 'B0HRRDDQNB' },
+      { lang: 'es', title: 'Las piedras de Tavi', paperback: 'B0HQXP8JSQ' }
+    ],
     hero: { en: 'Tavi, a little turtle with a big, quiet heart' },
     blurb: { en: 'Tavi says "I\'m fine" and tucks each hurt inside like a little pebble. Pebble by pebble her shell grows heavy, until her best friend Fern sits down beside her and simply stays.' },
     themeLine: { en: 'Feelings kept inside grow heavy. Feelings we share become a path.' }
@@ -80,10 +85,12 @@ const books = [
     subtitle: { en: 'A Story About Belonging and Making Room for Everyone', fr: 'Une histoire sur l\'appartenance et la place pour chacun' },
     value: 'belonging', moments: ['left-out', 'friendship'], status: 'live', languages: FIVE, color: '#A8DDA8',
     // Live since early Nov 2026: paperback B0HNX1BTYF, Kindle B0HNVY8T7Y (French Le Cocon: paperback B0HP44JZXG, Kindle B0HP3T3KVC).
-    amazon: az('B0HNX1BTYF', { fr: 'B0HP44JZXG' }), kindle: az('B0HNVY8T7Y', { fr: 'B0HP3T3KVC', es: 'B0HQYL7QBM' }), // FR store: Le Cocon; ES store Kindle: El Nidito
+    amazon: az('B0HNX1BTYF', { fr: 'B0HP44JZXG', es: 'B0HT825Q21', it: 'B0HRRPM34Z', de: 'B0HT7WQYZ6' }), kindle: az('B0HNVY8T7Y', { fr: 'B0HP3T3KVC', es: 'B0HQYL7QBM' }), // local stores open Le Cocon, El Nidito, Il Nido, Die Kuschelhütte
     editions: [
       { lang: 'fr', title: 'Le Cocon', paperback: 'B0HP44JZXG', kindle: 'B0HP3T3KVC' },
-      { lang: 'es', title: 'El Nidito', kindle: 'B0HQYL7QBM' }
+      { lang: 'es', title: 'El Nidito', paperback: 'B0HT825Q21', kindle: 'B0HQYL7QBM' },
+      { lang: 'it', title: 'Il Nido', paperback: 'B0HRRPM34Z' },
+      { lang: 'de', title: 'Die Kuschelhütte', paperback: 'B0HT7WQYZ6' }
     ],
     hero: { en: 'Quilla the porcupine and Bodie the badger' },
     refrain: { en: 'Scoop, loop, snug!', fr: 'Creuse, boucle, cocon !' },

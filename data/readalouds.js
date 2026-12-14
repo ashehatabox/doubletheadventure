@@ -17,7 +17,7 @@ module.exports = {
     fr: {youtube: 'InR92gZ5vBk'}
   },
   'pip-the-brave-parrot': {
-    en: {youtube: 'RP43uvUM4TI'},
+    en: {youtube: '95F_dXZrefU'},
     es: {youtube: 'rL7BoSEUbEE'}
   },
   'rainy-day-shiny-things': {

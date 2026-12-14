@@ -48,11 +48,11 @@ module.exports = {
     fr: {youtube: 'my7yz7EX1uo'}
   },
   'the-pebbles-inside': {
-    en: {youtube: 'HP49IqXq0oQ'},
+    en: {youtube: 'dzM8qORLyic'},
     fr: {youtube: 'X4DVc_CCTGY'}
   },
   'the-snug': {
-    en: {youtube: 'F8sxzOwsr4g'},
+    en: {youtube: 'GOHkhGX658U'},
     fr: {youtube: 'rL5-IvX86RA'}
   }
 };

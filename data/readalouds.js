@@ -44,7 +44,7 @@ module.exports = {
     fr: {youtube: 'ZnsIgBljmWc'}
   },
   'the-honest-little-raccoon': {
-    en: {youtube: 'IJW7g_8FvxQ'},
+    en: {youtube: 'Fq7HKKAF2lE'},
     fr: {youtube: 'my7yz7EX1uo'}
   },
   'the-pebbles-inside': {

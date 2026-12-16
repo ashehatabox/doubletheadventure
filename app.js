@@ -32,7 +32,9 @@ const { notify } = require('./lib/mailer');
 
 const SITE_URL = (process.env.SITE_URL || 'https://doubleadventure.ca').replace(/\/$/, '');
 // Google Analytics 4. Off unless GA_MEASUREMENT_ID (G-XXXXXXX) is set. Never loads on kids' pages (/play, reader).
-const GA_ID = /^G-[A-Z0-9]{4,20}$/.test(process.env.GA_MEASUREMENT_ID || '') ? process.env.GA_MEASUREMENT_ID : '';
+// Defaults to the A² Publishing GA4 property in production; set GA_MEASUREMENT_ID=off to disable.
+const GA_RAW = process.env.GA_MEASUREMENT_ID || (process.env.NODE_ENV === 'production' ? 'G-NNCEX1J6E6' : '');
+const GA_ID = /^G-[A-Z0-9]{4,20}$/.test(GA_RAW) ? GA_RAW : '';
 const gaAllowed = (basePath, data) => !!GA_ID && !/^\/play(\/|$)/.test(basePath || '') && !data.playMode && !data.readerMode;
 const EDUCATOR_PAGES = ['teachers', 'early-years', 'libraries', 'newcomers'];
 const PARTNER_PAGES = ['press', 'stores', 'sponsors', 'rights'];

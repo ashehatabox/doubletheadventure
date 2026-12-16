@@ -31,6 +31,9 @@ const { insert } = require('./lib/supabase');
 const { notify } = require('./lib/mailer');
 
 const SITE_URL = (process.env.SITE_URL || 'https://doubleadventure.ca').replace(/\/$/, '');
+// Google Analytics 4. Off unless GA_MEASUREMENT_ID (G-XXXXXXX) is set. Never loads on kids' pages (/play, reader).
+const GA_ID = /^G-[A-Z0-9]{4,20}$/.test(process.env.GA_MEASUREMENT_ID || '') ? process.env.GA_MEASUREMENT_ID : '';
+const gaAllowed = (basePath, data) => !!GA_ID && !/^\/play(\/|$)/.test(basePath || '') && !data.playMode && !data.readerMode;
 const EDUCATOR_PAGES = ['teachers', 'early-years', 'libraries', 'newcomers'];
 const PARTNER_PAGES = ['press', 'stores', 'sponsors', 'rights'];
 const POLICY_PAGES = ['privacy', 'terms', 'shipping'];
@@ -75,14 +78,16 @@ app.post('/stripe/webhook', express.raw({ type: 'application/json', limit: '1mb'
 app.use(express.urlencoded({ extended: false, limit: '20kb' }));
 app.use(express.json({ limit: '20kb' }));
 
-// Basic security headers. No third-party scripts run on this site.
+// Basic security headers. The only third-party script is Google Analytics (when GA_MEASUREMENT_ID is set), never on /play.
 app.use((req, res, next) => {
   res.set('X-Content-Type-Options', 'nosniff');
   res.set('Referrer-Policy', 'strict-origin-when-cross-origin');
   res.set('X-Frame-Options', 'SAMEORIGIN');
   res.set(
     'Content-Security-Policy',
-    "default-src 'self'; img-src 'self' data:; media-src 'self'; frame-src https://www.youtube-nocookie.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https://checkout.stripe.com"
+    GA_ID && !/^\/(fr\/)?play(\/|$)/.test(req.path)
+      ? "default-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; media-src 'self'; frame-src https://www.youtube-nocookie.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https://checkout.stripe.com"
+      : "default-src 'self'; img-src 'self' data:; media-src 'self'; frame-src https://www.youtube-nocookie.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https://checkout.stripe.com"
   );
   next();
 });
@@ -166,6 +171,7 @@ function page(req, res, view, data = {}, status = 200) {
     featured: bookView(catalog.get(site.featured), h, req),
     bookView: (b) => bookView(b, h, req),
     mapPoints,
+    gaId: gaAllowed(req.basePath, data) ? GA_ID : '',
     ...data,
     seo: { ...seo, fullTitle, canonical }
   });

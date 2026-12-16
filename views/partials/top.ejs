@@ -27,7 +27,8 @@
 <% if (typeof playMode !== 'undefined' && playMode) { %><link rel="stylesheet" href="<%= asset('/css/play.css') %>"><% } %>
 <% const isReader = typeof readerMode !== 'undefined' && readerMode; if (isReader) { %><link rel="stylesheet" href="<%= asset('/css/reader.css') %>"><script src="<%= asset('/js/reader.js') %>" defer></script><% } %>
 <% if (typeof jsonLd !== 'undefined' && jsonLd) { %><script type="application/ld+json"><%- JSON.stringify(jsonLd).replace(/</g, '\\u003c') %></script><% } %>
-<script src="<%= asset('/js/site.js') %>" defer></script>
+<% if (typeof gaId !== 'undefined' && gaId) { %><script async src="https://www.googletagmanager.com/gtag/js?id=<%= gaId %>"></script><script src="<%= asset('/js/ga.js') %>" data-ga="<%= gaId %>"></script>
+<% } %><script src="<%= asset('/js/site.js') %>" defer></script>
 <% if (typeof gameScript !== 'undefined' && gameScript) { %><script src="<%= asset('/js/play/common.js') %>" defer></script><script src="<%= asset('/js/play/' + gameScript + '.js') %>" defer></script><% } %>
 </head>
 <% if (isReader) { %><body class="reader-mode">

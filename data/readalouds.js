@@ -36,7 +36,7 @@ module.exports = {
     en: {youtube: 'D4MO6CECcSk'}
   },
   'the-desert-buzz': {
-    en: {youtube: 's5z-1rc1oCo'},
+    en: {youtube: '4-3rAndtTNA'},
     fr: {youtube: '878PV--pkh0'}
   },
   'the-fox-mistake': {

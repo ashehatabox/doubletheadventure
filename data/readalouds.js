@@ -40,7 +40,7 @@ module.exports = {
     fr: {youtube: '878PV--pkh0'}
   },
   'the-fox-mistake': {
-    en: {youtube: '48wrY-wemZ0'},
+    en: {youtube: 'TPuqlcCuTYI'},
     fr: {youtube: 'ZnsIgBljmWc'}
   },
   'the-honest-little-raccoon': {

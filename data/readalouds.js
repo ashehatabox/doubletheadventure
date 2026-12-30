@@ -21,7 +21,7 @@ module.exports = {
     es: {youtube: 'rL7BoSEUbEE'}
   },
   'rainy-day-shiny-things': {
-    en: {youtube: 'vy6pq0-x0mc'},
+    en: {youtube: 'qLGPawtL5NM'},
     fr: {youtube: 'etoZrKWer9w'}
   },
   'secret-hero': {

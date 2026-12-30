@@ -13,7 +13,7 @@ module.exports = {
     de: {youtube: 'ajVwcUWakBw'}
   },
   'friendship-bridge': {
-    en: {youtube: 'j3evdgvamzc'},
+    en: {youtube: '_plP1phNdkQ'},
     fr: {youtube: 'InR92gZ5vBk'}
   },
   'pip-the-brave-parrot': {
